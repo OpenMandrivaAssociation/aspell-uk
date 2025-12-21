@@ -18,6 +18,11 @@ License:	GPLv2+ and LGPLv2+
 Url:		https://aspell.sourceforge.net/
 Source0:	http://ftp.gnu.org/gnu/aspell/dict/%{languagecode}/aspell6-%{languagecode}-%{src_ver}.tar.bz2
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	aspell >= 0.60
 Requires:	aspell >= 0.60
 # Mandriva Stuff
